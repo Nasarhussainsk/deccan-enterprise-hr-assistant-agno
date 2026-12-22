@@ -1,0 +1,36 @@
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+.venv/
+
+# Python caches and build/test output
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.coverage
+coverage.xml
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+
+# Logs, temporary files, backups and process artifacts
+logs/
+*.log
+*.tmp
+*.temp
+*.bak
+*.old
+*~
+*.pid
+*.sock
